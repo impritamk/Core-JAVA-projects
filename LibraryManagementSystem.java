@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-// 1. ENCAPSULATION: We hide the data (private) and provide access via methods.
+
 class Book {
     private int id;
     private String title;
@@ -13,16 +13,15 @@ class Book {
         this.id = id;
         this.title = title;
         this.author = author;
-        this.isAvailable = true; // By default, a new book is available
+        this.isAvailable = true; 
     }
 
-    // Getters
+    
     public int getId() { return id; }
     public String getTitle() { return title; }
     public String getAuthor() { return author; }
     public boolean isAvailable() { return isAvailable; }
 
-    // Setters
     public void setAvailable(boolean available) { isAvailable = available; }
 
     @Override
@@ -32,12 +31,12 @@ class Book {
     }
 }
 
-// 2. DATA STRUCTURES: Using ArrayList to manage objects in memory.
+
 class Library {
     private List<Book> books;
 
     public Library() {
-        this.books = new ArrayList<>(); // Using dynamic array
+        this.books = new ArrayList<>();
     }
 
     public void addBook(Book book) {
@@ -87,14 +86,14 @@ class Library {
     }
 }
 
-// 3. MAIN CLASS: Handles the user interface loop.
+
 public class LibraryManagementSystem {
     public static void main(String[] args) {
         Library library = new Library();
         Scanner scanner = new Scanner(System.in);
         boolean running = true;
 
-        // Pre-load a book so the library isn't empty
+
         library.addBook(new Book(101, "Java: The Complete Reference", "Herbert Schildt"));
 
         System.out.println("Welcome to the Core Java Library System");
@@ -108,13 +107,13 @@ public class LibraryManagementSystem {
             System.out.print("Choose an option: ");
 
             int choice = scanner.nextInt();
-            scanner.nextLine(); // Consume the newline character
+            scanner.nextLine(); 
 
             switch (choice) {
                 case 1:
                     System.out.print("Enter Book ID: ");
                     int id = scanner.nextInt();
-                    scanner.nextLine(); // Consume newline
+                    scanner.nextLine(); 
                     System.out.print("Enter Book Title: ");
                     String title = scanner.nextLine();
                     System.out.print("Enter Author: ");
